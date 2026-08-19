@@ -3,6 +3,9 @@
 An interactive, state-driven JavaScript application that manages a reading list using an **Array of Objects** as a single source of truth.
 
 ---
+LIVE DEMO:      https://agent-6a85f3fdacde7ba3766--serene-baklava-d28de7.netlify.app/
+ GIT HUB REPOSITORY:      https://github.com/wdnmaster/digital-bookshelf-tracker
+
 
 ## 📌 Features
 * **State Management:** Centralized `myBookshelfState` array containing complex book objects (`id`, `title`, `author`, `isRead`).
